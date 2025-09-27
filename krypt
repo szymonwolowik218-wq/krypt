@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sprzedaż e-booków o kryptowalutach</title>
+<style>
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f9fc;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+  header {
+    background-color: #1e2a78;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    font-weight: 700;
+  }
+  main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+  .intro {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .intro h2 {
+    font-weight: 600;
+    color: #1e2a78;
+  }
+  .ebooks {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 50px;
+  }
+  .ebook {
+    background: white;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1 1 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .ebook h3 {
+    margin-top: 0;
+    color: #1e2a78;
+  }
+  .ebook p {
+    flex-grow: 1;
+  }
+  .price-old {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 10px;
+  }
+  .price-new {
+    font-weight: 700;
+    color: #d9534f;
+    font-size: 1.2em;
+  }
+  button {
+    margin-top: 20px;
+    background-color: #1e2a78;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #163cbb;
+  }
+  .package {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .package h2 {
+    color: #1e2a78;
+  }
+  .package p {
+    font-size: 1.1em;
+    margin: 10px 0 20px 0;
+  }
+  footer {
+    text-align: center;
+    color: #777;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+    font-size: 0.9em;
+  }
+  @media(max-width: 700px) {
+    .ebooks {
+      flex-direction: column;
+      align-items: center;
+    }
+    .ebook {
+      flex: 1 1 100%;
+      max-width: 350px;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>E-booki o kryptowalutach – naucz się zarabiać!</h1>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>3 e-booki, które wprowadzą Cię w świat kryptowalut</h2>
+    <p>Kup każdy e-book osobno w promocji za 29,99 zł lub cały pakiet za 69,99 zł (promocja z 100 zł).</p>
+  </section>
+
+  <section class="ebooks">
+    <article class="ebook">
+      <h3>Kryptowaluty – podstawy</h3>
+      <p>Dowiedz się, czym są kryptowaluty i blockchain, poznaj podstawowe pojęcia i zacznij swoją przygodę z krypto.</p>
+      <div>
+        <span class="price-old">36,99 zł</span>
+        <span class="price-new">29,99 zł</span>
+      </div>
+      <button onclick="alert('Dodano do koszyka: Kryptowaluty – podstawy')">Kup teraz</button>
+    </article>
+
+    <article class="ebook">
+      <h3>10 strategii – wady i zalety danych kryptowalut</h3>
+      <p>Przedstawiamy 10 popularnych strategii inwestycyjnych wraz z ich wadami i zaletami oraz analizą konkretnych kryptowalut.</p>
+      <div>
+        <span class="price-old">36,99 zł</span>
+        <span class="price-new">29,99 zł</span>
+      </div>
+      <button onclick="alert('Dodano do koszyka: 10 strategii – wady i zalety')">Kup teraz</button>
+    </article>
+
+    <article class="ebook">
+      <h3>10 tańszych kryptowalut – wady i zalety</h3>
+      <p>Poznaj 10 ciekawych, tańszych kryptowalut, ich mocne i słabe strony oraz potencjał na przyszłość.</p>
+      <div>
+        <span class="price-old">36,99 zł</span>
+        <span class="price-new">29,99 zł</span>
+      </div>
+      <button onclick="alert('Dodano do koszyka: 10 tańszych kryptowalut – wady i zalety')">Kup teraz</button>
+    </article>
+  </section>
+
+  <section class="package">
+    <h2>Pakiet wszystkich 3 e-booków</h2>
+    <p>Oszczędź kupując komplet! Promocyjna cena: <strong>69,99 zł</strong> zamiast 100 zł.</p>
+    <button onclick="alert('Dodano do koszyka: Pakiet 3 e-booków')">Kup pakiet</button>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 TwojaNazwa.pl | Polityka prywatności | Regulamin
+</footer>
+</body>
+</html>
+
